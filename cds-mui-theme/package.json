@@ -1,0 +1,84 @@
+{
+    "name": "cds-mui-theme",
+    "private": false,
+    "version": "6.0.2",
+    "description": "It is a package containing a Verizon Design System theme to be used in your Material UI projects. In addition, you can easily switch the mode between light and dark using the hook provided",
+    "type": "module",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        "import": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js"
+        },
+        "require": {
+            "types": "./dist/index.d.cts",
+            "require": "./dist/index.cjs"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "dev": "tsup --watch src/index.ts",
+        "build": "tsup src/index.ts",
+        "lint": "eslint \"*/**/*.{js,ts,tsx}\" --fix",
+        "prettier": "prettier --ignore-path .gitignore \"**/*.{js,json,ts,tsx,scss,css,md}\"",
+        "format": "npm run prettier --write",
+        "prepare": "husky install",
+        "publish-patch": "npm run build && npm version patch && npm publish --access public",
+        "publish-minor": "npm run build && npm version minor && npm publish --access public",
+        "publish-major": "npm run build && npm version major && npm publish --access public"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@gitlab.verizon.com:UUIV_UnifiedUI/canvaslibrary/canvas-design-theming/cds-mui-theme.git"
+    },
+    "keywords": [
+        "mui5",
+        "theme",
+        "canvas",
+        "vds"
+    ],
+    "devDependencies": {
+        "@babel/preset-react": "^7.23.3",
+        "@types/node": "^20.11.17",
+        "@types/react": "^18.2.55",
+        "@types/react-dom": "^18.2.19",
+        "@types/react-router-dom": "^5.3.3",
+        "@types/tinycolor2": "^1.4.6",
+        "@typescript-eslint/eslint-plugin": "^6.21.0",
+        "@typescript-eslint/parser": "^6.21.0",
+        "@vitejs/plugin-react": "^4.2.1",
+        "@vitejs/plugin-react-swc": "^3.6.0",
+        "eslint": "^8.56.0",
+        "eslint-config-prettier": "^9.1.0",
+        "eslint-config-standard-with-typescript": "^43.0.1",
+        "eslint-plugin-import": "^2.29.1",
+        "eslint-plugin-n": "^16.6.2",
+        "eslint-plugin-prettier": "^5.1.3",
+        "eslint-plugin-promise": "^6.1.1",
+        "eslint-plugin-react": "^7.33.2",
+        "eslint-plugin-react-hooks": "^4.6.0",
+        "husky": "^9.0.10",
+        "pathe": "^1.1.2",
+        "prettier": "^3.2.5",
+        "prettier-eslint": "^16.3.0",
+        "tsup": "^8.0.1",
+        "typescript": "^5.3.3",
+        "vite": "^5.1.1",
+        "vite-plugin-svgr": "^4.2.0"
+    },
+    "dependencies": {
+        "@emotion/react": "^11.13.3",
+        "@emotion/styled": "^11.13.0",
+        "@mui/material": "^6.1.6"
+    },
+    "peerDependencies": {
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+    },
+    "author": "Canvas",
+    "license": "MIT"
+}
